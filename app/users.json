@@ -1,0 +1,50 @@
+[
+  {
+    "user": "admin",
+    "email": "admin@gmail.com",
+    "password": "adminpass",
+    "role": "admin",
+    "grado": "Administrador",
+    "horas": 80
+  },
+  {
+    "user": "usuario",
+    "email": "user@gmail.com",
+    "password": "userpass",
+    "role": "user",
+    "grado": "Décimo 1",
+    "horas": 11
+  },
+  {
+    "user": "merli",
+    "email": "merli@gmail.com",
+    "password": "merlipass",
+    "role": "user",
+    "grado": "Once 1",
+    "horas": 16
+  },
+  {
+    "user": "salome",
+    "email": "salome@gmail.com",
+    "password": "salomepass",
+    "role": "user",
+    "grado": "Once 2",
+    "horas": 2
+  },
+  {
+    "user": "isa",
+    "email": "isa@gmail.com",
+    "password": "isapass",
+    "role": "user",
+    "grado": "Once 1",
+    "horas": 2
+  },
+  {
+    "user": "natha",
+    "email": "natha@gmail.com",
+    "password": "nathapass",
+    "role": "user",
+    "grado": "Once 1",
+    "horas": 4
+  }
+]
